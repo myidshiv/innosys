@@ -55,7 +55,7 @@ export default function Services() {
     <section id="services" className="py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <motion.h2 
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -63,7 +63,7 @@ export default function Services() {
           >
             Our <span className="text-accent-600">Services</span>
           </motion.h2>
-          <motion.p 
+          <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -92,7 +92,7 @@ export default function Services() {
               </div>
               <h3 className="text-xl font-bold text-primary-900 mb-3">{service.title}</h3>
               <p className="text-slate-600 mb-6 line-clamp-3 group-hover:line-clamp-none transition-all duration-300">{service.description}</p>
-               {/* <a href="#contact" className="inline-flex items-center text-accent-600 font-semibold group-hover:text-primary-900 transition-colors">
+              {/* <a href="#contact" className="inline-flex items-center text-accent-600 font-semibold group-hover:text-primary-900 transition-colors">
                 Learn More <span className="ml-2 group-hover:translate-x-2 transition-transform">→</span>
               </a>*/}
             </motion.div>

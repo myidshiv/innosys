@@ -6,14 +6,20 @@ export default function Footer() {
     <footer className="bg-primary-900 pt-20 pb-10 border-t-4 border-accent-500">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
-          
+
           {/* Company Info */}
           <div className="lg:col-span-1">
             <div className="flex items-center gap-2 mb-6">
-              <img src="/images/logo.jpg" alt="Innosys Infotech Logo" className="w-10 h-10 rounded-lg object-contain bg-white shadow-lg" />
-              <div>
-                <h1 className="font-bold text-xl leading-tight text-white">INNOSYS</h1>
-                <p className="text-xs font-semibold tracking-wider text-accent-500">INFOTECH PVT. LTD.</p>
+              <img src="/images/logo.jpg" alt="Innosys Infotech Logo" className="w-16 h-16 rounded-lg object-contain bg-white shadow-lg" />
+              <div className="flex flex-col">
+                <h1 className="font-black text-2xl leading-none tracking-tight text-white">INNOSYS</h1>
+                <div className="flex items-baseline gap-1 mt-0.5">
+                  <span className="font-bold text-lg leading-none bg-gradient-to-r from-blue-700 to-cyan-500 bg-clip-text text-transparent tracking-wide">INFOTECH</span>
+                  <span className="text-[10px] font-semibold leading-none text-slate-200">Pvt. Ltd.</span>
+                </div>
+                <div className="mt-0.5 border-t border-white/30 pt-0.5">
+                  <p className="text-[7px] tracking-[0.2em] font-medium text-slate-300 uppercase">A New Touch. A New Thought.</p>
+                </div>
               </div>
             </div>
             <p className="text-slate-400 text-sm leading-relaxed mb-6">
@@ -84,9 +90,9 @@ export default function Footer() {
             <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
           </div>*/}
           <p className="text-sm text-slate-400">
-              Designed &amp; Developed by{" "}
-              <a href="https://www.tejexaai.com" target="_blank" rel="noopener noreferrer" className="font-semibold text-accent-400 hover:text-white transition-colors duration-300" aria-label=" www.tejexaAI.com" > TejexaAI.com </a>
-         </p>
+            Designed &amp; Developed by{" "}
+            <a href="https://www.tejexaai.com" target="_blank" rel="noopener noreferrer" className="font-semibold text-accent-400 hover:text-white transition-colors duration-300" aria-label=" www.tejexaAi.com" > TejexaAi.com </a>
+          </p>
         </div>
       </div>
     </footer>

@@ -36,10 +36,16 @@ export default function Navbar() {
         <div className="flex justify-between items-center">
           <div className="flex-shrink-0 flex items-center cursor-pointer" onClick={() => window.scrollTo(0, 0)}>
             <div className="flex items-center gap-2">
-              <img src="/images/logo.jpg" alt="Innosys Infotech Logo" className="w-10 h-10 rounded-lg object-contain bg-white shadow-lg" />
-              <div>
-                <h1 className={`font-bold text-xl leading-tight ${isScrolled ? 'text-primary-900' : 'text-white'}`}>INNOSYS</h1>
-                <p className={`text-xs font-semibold tracking-wider ${isScrolled ? 'text-accent-600' : 'text-accent-500'}`}>INFOTECH PVT. LTD.</p>
+              <img src="/images/logo.jpg" alt="Innosys Infotech Logo" className="w-16 h-16 rounded-lg object-contain bg-white shadow-lg" />
+              <div className="flex flex-col">
+                <h1 className={`font-black text-2xl leading-none tracking-tight ${isScrolled ? 'text-primary-900' : 'text-white'}`}>INNOSYS</h1>
+                <div className="flex items-baseline gap-1 mt-0.5">
+                  <span className="font-bold text-lg leading-none bg-gradient-to-r from-blue-700 to-cyan-500 bg-clip-text text-transparent tracking-wide">INFOTECH</span>
+                  <span className={`text-[10px] font-semibold leading-none ${isScrolled ? 'text-slate-800' : 'text-slate-200'}`}>Pvt. Ltd.</span>
+                </div>
+                <div className={`mt-0.5 border-t ${isScrolled ? 'border-primary-900/30' : 'border-white/30'} pt-0.5`}>
+                  <p className={`text-[7px] tracking-[0.2em] font-medium ${isScrolled ? 'text-slate-600' : 'text-slate-300'} uppercase`}>A New Touch. A New Thought.</p>
+                </div>
               </div>
             </div>
           </div>

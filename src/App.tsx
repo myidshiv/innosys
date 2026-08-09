@@ -54,9 +54,16 @@ export default function App() {
           >
             <div className="w-16 h-16 border-4 border-slate-700 border-t-accent-500 rounded-full animate-spin mb-4"></div>
             <div className="flex flex-col items-center gap-4">
-              <img src="/images/logo.jpg" alt="Innosys Infotech Logo" className="w-16 h-16 rounded-xl object-contain bg-white shadow-xl" />
-              <div className="text-white font-bold text-xl flex flex-col items-center gap-1">
-                INNOSYS <span className="text-accent-500 text-sm tracking-wider">INFOTECH PVT. LTD.</span>
+              <img src="/images/logo.jpg" alt="Innosys Infotech Logo" className="w-24 h-24 rounded-xl object-contain bg-white shadow-xl" />
+              <div className="flex flex-col items-center text-center">
+                <h1 className="font-black text-3xl leading-none tracking-tight text-white">INNOSYS</h1>
+                <div className="flex items-baseline gap-1 mt-1">
+                  <span className="font-bold text-xl leading-none bg-gradient-to-r from-blue-700 to-cyan-500 bg-clip-text text-transparent tracking-wide">INFOTECH</span>
+                  <span className="text-xs font-semibold leading-none text-slate-200">Pvt. Ltd.</span>
+                </div>
+                <div className="mt-1 border-t border-white/30 pt-1 w-full text-center flex justify-center">
+                  <p className="text-[8px] tracking-[0.2em] font-medium text-slate-300 uppercase">A New Touch. A New Thought.</p>
+                </div>
               </div>
             </div>
           </motion.div>
