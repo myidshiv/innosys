@@ -75,11 +75,5 @@ body {
   box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
 }
 .client-logo {
-  filter: grayscale(100%);
-  opacity: 0.6;
   transition: all 0.3s ease;
-}
-.client-card:hover .client-logo {
-  filter: grayscale(0%);
-  opacity: 1;
 }
