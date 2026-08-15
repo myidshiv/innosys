@@ -26,13 +26,13 @@ export default function Footer() {
               Delivering advanced and reliable solutions in IT Infrastructure, Security, Networking, and Automation to help businesses operate securely and intelligently.
             </p>
             <div className="flex space-x-4">
-              <a href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-white hover:bg-accent-500 hover:text-primary-900 transition-colors">
+              <a href="https://www.facebook.com/innosysinfotech/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-white hover:bg-accent-500 hover:text-primary-900 transition-colors">
                 <Facebook size={20} />
               </a>
               <a href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-white hover:bg-accent-500 hover:text-primary-900 transition-colors">
                 <Linkedin size={20} />
               </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-white hover:bg-accent-500 hover:text-primary-900 transition-colors">
+              <a href="https://www.instagram.com/innosysinfotech?igsh=bGl3dHNzdG90dWhp" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-white hover:bg-accent-500 hover:text-primary-900 transition-colors">
                 <Instagram size={20} />
               </a>
             </div>
